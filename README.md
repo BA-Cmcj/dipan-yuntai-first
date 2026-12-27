@@ -1,4 +1,4 @@
-# YAYA-duolun2 — 云台工程（双 HI226 + 大 yaw DM4310 + 四舵轮底盘）
+# YAYA-duolun2 — 云台工程（双 HI226 + 大 yaw DM4310 + 四舵轮底盘）（这里写的一坨，AI还是不靠谱呃啊）
 
 STM32H723VGT6。当前部分：**两路 HiPNUC HI226 陀螺仪**（USART2/UART8，DMA 接收，出 yaw + yaw 角速度）、
 **云台大 yaw 达妙 DM4310**（FDCAN2，MIT 模式速度控制，陀螺仪闭环）、**遥控**（USART3 + TIM5）、
